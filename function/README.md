@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://aws.amazon.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="72" alt="AWS"></a>
+<a href="https://aws.amazon.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" height="72" alt="AWS"></a>
 &nbsp;&nbsp;
 <a href="https://aws.amazon.com/lambda/" target="_blank"><img src="https://icon.icepanel.io/AWS/svg/Compute/Lambda.svg" height="72" alt="Lambda"></a>
 &nbsp;&nbsp;
